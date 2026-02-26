@@ -1,0 +1,298 @@
+:root{
+  --bg: #633F33;
+  --paper: #F6EFE6;
+  --ink: #2b1c16;
+  --accent: #b31b1b;
+  --shadow: 0 18px 40px rgba(0,0,0,.25);
+  --radius: 22px;
+}
+
+*{ box-sizing: border-box; }
+html,body{ margin:0; padding:0; }
+body{
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Montserrat", system-ui, -apple-system, Segoe UI, Arial;
+}
+
+.bg{
+  min-height: 100vh;
+  background: radial-gradient(1200px 800px at 10% 0%, rgba(255,255,255,.12), transparent 55%),
+              radial-gradient(900px 700px at 90% 30%, rgba(0,0,0,.18), transparent 60%),
+              var(--bg);
+}
+
+.topbar{
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 14px 18px;
+  background: rgba(0,0,0,.12);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+.tg{
+  color: rgba(255,255,255,.9);
+  font-weight: 600;
+  letter-spacing: .5px;
+}
+
+.wrap{
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 22px 16px 60px;
+}
+
+.two-panels{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.panel{
+  padding: 26px 22px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+.paper{
+  background:
+    radial-gradient(900px 300px at 20% 10%, rgba(0,0,0,.06), transparent 55%),
+    linear-gradient(180deg, rgba(255,255,255,.6), rgba(255,255,255,.15)),
+    var(--paper);
+  border: 1px solid rgba(0,0,0,.06);
+}
+
+.title{
+  font-family: "Caveat", cursive;
+  font-size: 44px;
+  line-height: 1.05;
+  margin: 8px 0 14px;
+}
+.equals{ margin: 0 6px; }
+
+.love{ position: relative; display:inline-block; }
+.wrong{
+  display:inline-block;
+  position: relative;
+  color: rgba(43,28,22,.75);
+}
+.wrong:after{
+  content:"";
+  position:absolute;
+  left:-2px; right:-2px;
+  top:55%;
+  height:2px;
+  background: var(--accent);
+  transform: rotate(-8deg);
+}
+.fix{
+  position:absolute;
+  left: 8px;
+  top: -18px;
+  font-size: 34px;
+  color: var(--accent);
+  font-family: "Bad Script", cursive;
+  transform: rotate(-6deg);
+}
+
+.subtitle{
+  font-family: "Caveat", cursive;
+  font-size: 38px;
+  margin: 0 0 10px;
+}
+.subtitle2{
+  font-family: "Caveat", cursive;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.text{ font-size: 14px; line-height: 1.5; margin: 10px 0; }
+.bigtext{ font-size: 16px; }
+
+.meta{ display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.tag{
+  display:inline-block;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(179,27,27,.12);
+  border: 1px dashed rgba(179,27,27,.6);
+  font-weight: 600;
+}
+.note{
+  font-family: "Bad Script", cursive;
+  color: rgba(43,28,22,.85);
+}
+
+.photo{
+  background: rgba(255,255,255,.45);
+  border: 2px solid rgba(179,27,27,.35);
+  border-radius: 18px;
+  box-shadow: 0 10px 20px rgba(0,0,0,.12);
+  overflow: hidden;
+  position: relative;
+}
+.photo.big{ height: 240px; margin: 12px 0 10px; }
+.photo.sm{ height: 120px; }
+.photo-ph{
+  height: 100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family: "Bad Script", cursive;
+  opacity: .7;
+}
+
+.collage{
+  margin-top: 14px;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.tilt{ transform: rotate(-2.4deg); }
+.tilt2{ transform: rotate(2.2deg); }
+
+.where{
+  margin-top: 14px;
+  display:flex;
+  gap: 10px;
+  align-items:flex-start;
+}
+.pin{ font-size: 22px; }
+.where-title{
+  font-family: "Caveat", cursive;
+  font-size: 26px;
+  margin-bottom: 2px;
+}
+.where-text{ font-size: 14px; }
+
+.hearts{
+  position:absolute;
+  top: 14px;
+  right: 16px;
+  color: rgba(179,27,27,.9);
+  font-family: "Bad Script", cursive;
+  transform: rotate(6deg);
+  opacity:.9;
+  user-select:none;
+}
+
+.timeline{ margin-top: 6px; display:flex; flex-direction:column; gap: 10px; }
+.time-item{
+  display:grid;
+  grid-template-columns: 70px 1fr;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px dashed rgba(43,28,22,.25);
+  background: rgba(255,255,255,.35);
+}
+.t{
+  font-weight: 700;
+  color: rgba(179,27,27,.95);
+}
+.d{ font-size: 14px; line-height: 1.35; }
+
+.countdown-block{
+  margin-top: 16px;
+  padding: 14px 14px;
+  border-radius: 18px;
+  background: rgba(179,27,27,.10);
+  border: 1px dashed rgba(179,27,27,.55);
+}
+.countdown{
+  font-weight: 700;
+  letter-spacing: .5px;
+  font-size: 18px;
+}
+
+.mini-photos{
+  margin-top: 14px;
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.sign{
+  margin-top: 16px;
+  font-size: 14px;
+}
+.hand{
+  font-family: "Bad Script", cursive;
+  font-size: 18px;
+  color: rgba(179,27,27,.95);
+}
+
+.rsvp{
+  margin-top: 18px;
+  padding: 22px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.form{
+  margin-top: 10px;
+  display:grid;
+  gap: 12px;
+}
+label{ font-size: 13px; display:grid; gap: 6px; }
+input, select, textarea{
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(43,28,22,.18);
+  background: rgba(255,255,255,.6);
+  outline: none;
+  font-family: inherit;
+}
+input:focus, select:focus, textarea:focus{
+  border-color: rgba(179,27,27,.55);
+  box-shadow: 0 0 0 4px rgba(179,27,27,.12);
+}
+.btn{
+  border: none;
+  border-radius: 999px;
+  padding: 12px 16px;
+  font-weight: 700;
+  background: rgba(179,27,27,.92);
+  color: white;
+  cursor: pointer;
+}
+.btn:hover{ filter: brightness(1.02); }
+.status{ font-size: 13px; opacity: .85; min-height: 18px; }
+
+.footer{
+  margin-top: 18px;
+  display:flex;
+  justify-content:center;
+}
+.toTop{
+  color: rgba(255,255,255,.9);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 14px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  background: rgba(0,0,0,.12);
+}
+
+/* Появление при скролле */
+.reveal{
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.is-visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Адаптив под телефон */
+@media (max-width: 920px){
+  .two-panels{ grid-template-columns: 1fr; }
+  .title{ font-size: 40px; }
+  .photo.big{ height: 220px; }
+}

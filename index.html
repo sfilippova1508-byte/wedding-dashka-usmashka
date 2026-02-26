@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Дашка + Усмашка</title>
+
+  <!-- Рукописные шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Caveat:wght@400;600&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <header class="topbar">
+      <div class="tg">TG: @DASHKA_USMASHKA</div>
+    </header>
+
+    <main class="wrap">
+      <section class="two-panels">
+        <!-- ЛЕВАЯ ПАНЕЛЬ -->
+        <article class="panel paper reveal">
+          <div class="scribble hearts">♥ ♥ ♥</div>
+
+          <h1 class="title">
+            Дашка + Усмашка
+            <span class="equals">=</span>
+            <span class="love">
+              <span class="wrong">любофь</span>
+              <span class="fix">любовь</span>
+            </span>
+          </h1>
+
+          <div class="photo big">
+            <!-- Поставь сюда своё фото -->
+            <div class="photo-ph">Фото пары (замени)</div>
+          </div>
+
+          <div class="meta">
+            <div class="tag">15 августа 2026</div>
+            <div class="note">Узнали? Да-да, мы сами в шоке!</div>
+          </div>
+
+          <div class="collage">
+            <div class="photo sm"><div class="photo-ph">Фото</div></div>
+            <div class="photo sm tilt"><div class="photo-ph">Фото</div></div>
+            <div class="photo sm"><div class="photo-ph">Фото</div></div>
+            <div class="photo sm tilt2"><div class="photo-ph">Фото</div></div>
+          </div>
+
+          <p class="text bigtext">
+            Мы так вас любим! Поэтому приглашаем стать свидетелями дня рождения нашей семьи 💍
+          </p>
+
+          <div class="where">
+            <div class="pin">📍</div>
+            <div>
+              <div class="where-title">Где?</div>
+              <div class="where-text">Город / площадка / адрес (впишешь сама)</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ПРАВАЯ ПАНЕЛЬ -->
+        <article class="panel paper reveal">
+          <h2 class="subtitle">Во сколько?</h2>
+
+          <div class="timeline">
+            <div class="time-item">
+              <div class="t">14:30</div>
+              <div class="d">сбор гостей и фуршет — расслабляемся после дороги</div>
+            </div>
+            <div class="time-item">
+              <div class="t">15:30</div>
+              <div class="d">церемония — смеёмся и немножко плачем</div>
+            </div>
+            <div class="time-item">
+              <div class="t">16:15</div>
+              <div class="d">банкет и гастрономическое удовольствие</div>
+            </div>
+            <div class="time-item">
+              <div class="t">18:00</div>
+              <div class="d">интерактивы и танцы (отказы не принимаются)</div>
+            </div>
+            <div class="time-item">
+              <div class="t">23:00</div>
+              <div class="d">официальное окончание вечера</div>
+            </div>
+          </div>
+
+          <div class="countdown-block reveal">
+            <div class="subtitle2">До нашей встречи осталось</div>
+            <div id="countdown" class="countdown">—</div>
+          </div>
+
+          <div class="mini-photos reveal">
+            <div class="photo sm"><div class="photo-ph">Фото</div></div>
+            <div class="photo sm tilt"><div class="photo-ph">Фото</div></div>
+            <div class="photo sm"><div class="photo-ph">Фото</div></div>
+          </div>
+
+          <p class="sign reveal">
+            С нетерпением ждём вас на нашем празднике любви!<br/>
+            <span class="hand">Ваши Усман и Дарья</span>
+          </p>
+        </article>
+      </section>
+
+      <!-- RSVP -->
+      <section class="rsvp paper reveal" id="rsvp">
+        <h2 class="subtitle">Подтвердите участие</h2>
+        <p class="text">
+          Пожалуйста, заполните форму — нам важно понять количество гостей и предпочтения 💛
+        </p>
+
+        <!-- ВАЖНО: сюда вставим ссылку Google Form (см. шаг 5) -->
+        <form id="rsvpForm" class="form">
+          <label>
+            Ваше имя и фамилия
+            <input name="name" type="text" required placeholder="Например: Маша Иванова" />
+          </label>
+
+          <label>
+            Вы придёте?
+            <select name="attendance" required>
+              <option value="" disabled selected>Выберите…</option>
+              <option>Да, приду</option>
+              <option>Не смогу</option>
+              <option>Пока не уверен(а)</option>
+            </select>
+          </label>
+
+          <label>
+            Что вы пьёте?
+            <select name="alcohol" required>
+              <option value="" disabled selected>Выберите…</option>
+              <option>Шампанское / игристое</option>
+              <option>Белое вино</option>
+              <option>Красное вино</option>
+              <option>Розовое вино</option>
+              <option>Пиво</option>
+              <option>Виски</option>
+              <option>Водка</option>
+              <option>Джин</option>
+              <option>Ром</option>
+              <option>Без алкоголя</option>
+            </select>
+          </label>
+
+          <label>
+            Комментарий (аллергии / пожелания)
+            <textarea name="comment" rows="3" placeholder="Например: не ем орехи"></textarea>
+          </label>
+
+          <button type="submit" class="btn">Отправить</button>
+
+          <div id="formStatus" class="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <a class="toTop" href="#rsvp">RSVP ↓</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
